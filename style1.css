@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1em;
+    background-color: #1f2039;
+    margin: auto;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+
+
+.content1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    gap: 1000px;
+    padding: 20px 50px;
+}
+
+.content2 {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.content2 a:hover {
+    text-decoration: underline;
+}
